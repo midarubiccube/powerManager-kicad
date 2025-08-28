@@ -1,7 +1,10 @@
-電源管理基板_改1-backups/
+*-backups/
 fp-*
 ~*
 gerber/
+LiB/
+*.step
+_autosave*
 *bak
 *_prl
 *-table
